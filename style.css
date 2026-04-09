@@ -1,0 +1,53 @@
+body {
+    font-family: sans-serif;
+    background: radial-gradient(circle, #ff7b00, #ff3c00, #000);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.container {
+    width: 400px;
+}
+
+/* TÍTULO */
+h1 {
+    text-align: center;
+    color: #fff;
+}
+
+/* LISTA */
+.episodios {
+    padding: 0;
+    list-style-position: inside;
+}
+
+/* ITENS PADRÃO */
+.episodios li {
+    padding: 12px;
+    margin-bottom: 8px;
+    background: #222;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+/* HOVER */
+.episodios li:hover {
+    background: #333;
+    transform: translateX(5px);
+}
+
+/* EPISÓDIO FAVORITO */
+.favorito {
+    background: linear-gradient(90deg, gold, orange);
+    color: gold;
+    font-weight: bold;
+    border: 2px solid #fff;
+    box-shadow: 0 0 10px gold;
+}
+
+/* Ícone no favorito */
+.favorito::before {
+    content: "⭐ ";
+}
